@@ -33,8 +33,8 @@
   <text x="22" y="56" fill="#9daec3" font-size="11">Sessions · last 30 complete days</text>
 
 <rect x="50.0" y="80" width="50.4" height="120" rx="3" fill="#161e2b"/>
-    <rect x="50.0" y="173.3" width="50.4" height="26.7" rx="3" fill="url(#vc-green)" id="vc-y-0" class="vc-y"><title>Mon: 20 sessions</title></rect>
-    <text x="75.2" y="169.3" text-anchor="middle" fill="#9daec3" font-size="9">20</text>
+    <rect x="50.0" y="158.7" width="50.4" height="41.3" rx="3" fill="url(#vc-green)" id="vc-y-0" class="vc-y"><title>Mon: 31 sessions</title></rect>
+    <text x="75.2" y="154.7" text-anchor="middle" fill="#9daec3" font-size="9">31</text>
     <rect x="112.4" y="80" width="50.4" height="120" rx="3" fill="#161e2b"/>
     <rect x="112.4" y="174.7" width="50.4" height="25.3" rx="3" fill="url(#vc-green)" id="vc-y-1" class="vc-y"><title>Tue: 19 sessions</title></rect>
     <text x="137.6" y="170.7" text-anchor="middle" fill="#9daec3" font-size="9">19</text>
