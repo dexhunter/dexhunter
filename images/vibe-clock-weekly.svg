@@ -33,8 +33,8 @@
   <text x="22" y="56" fill="#9daec3" font-size="11">Sessions · last 30 complete days</text>
 
 <rect x="50.0" y="80" width="50.4" height="120" rx="3" fill="#161e2b"/>
-    <rect x="50.0" y="159.6" width="50.4" height="40.4" rx="3" fill="url(#vc-green)" id="vc-y-0" class="vc-y"><title>Mon: 31 sessions</title></rect>
-    <text x="75.2" y="155.6" text-anchor="middle" fill="#9daec3" font-size="9">31</text>
+    <rect x="50.0" y="157.0" width="50.4" height="43.0" rx="3" fill="url(#vc-green)" id="vc-y-0" class="vc-y"><title>Mon: 33 sessions</title></rect>
+    <text x="75.2" y="153.0" text-anchor="middle" fill="#9daec3" font-size="9">33</text>
     <rect x="112.4" y="80" width="50.4" height="120" rx="3" fill="#161e2b"/>
     <rect x="112.4" y="160.9" width="50.4" height="39.1" rx="3" fill="url(#vc-green)" id="vc-y-1" class="vc-y"><title>Tue: 30 sessions</title></rect>
     <text x="137.6" y="156.9" text-anchor="middle" fill="#9daec3" font-size="9">30</text>
@@ -48,8 +48,8 @@
     <rect x="299.7" y="80.0" width="50.4" height="120.0" rx="3" fill="url(#vc-green)" id="vc-y-4" class="vc-y"><title>Fri: 92 sessions</title></rect>
     <text x="324.9" y="76.0" text-anchor="middle" fill="#9daec3" font-size="9">92</text>
     <rect x="362.1" y="80" width="50.4" height="120" rx="3" fill="#161e2b"/>
-    <rect x="362.1" y="94.3" width="50.4" height="105.7" rx="3" fill="url(#vc-green)" id="vc-y-5" class="vc-y"><title>Sat: 81 sessions</title></rect>
-    <text x="387.4" y="90.3" text-anchor="middle" fill="#9daec3" font-size="9">81</text>
+    <rect x="362.1" y="97.0" width="50.4" height="103.0" rx="3" fill="url(#vc-green)" id="vc-y-5" class="vc-y"><title>Sat: 79 sessions</title></rect>
+    <text x="387.4" y="93.0" text-anchor="middle" fill="#9daec3" font-size="9">79</text>
     <rect x="424.6" y="80" width="50.4" height="120" rx="3" fill="#161e2b"/>
     <rect x="424.6" y="136.1" width="50.4" height="63.9" rx="3" fill="url(#vc-green)" id="vc-y-6" class="vc-y"><title>Sun: 49 sessions</title></rect>
     <text x="449.8" y="132.1" text-anchor="middle" fill="#9daec3" font-size="9">49</text>
