@@ -52,7 +52,7 @@
     <rect x="164.5" y="80" width="14.5" height="120" rx="2" fill="#161e2b"/>
     <rect x="164.5" y="165.2" width="14.5" height="34.8" rx="2" fill="url(#vc-blue)" id="vc-y-7" class="vc-y"><title>7:00 — 9 sessions</title></rect>
     <rect x="183.0" y="80" width="14.5" height="120" rx="2" fill="#161e2b"/>
-    <rect x="183.0" y="122.6" width="14.5" height="77.4" rx="2" fill="url(#vc-blue)" id="vc-y-8" class="vc-y"><title>8:00 — 20 sessions</title></rect>
+    <rect x="183.0" y="126.5" width="14.5" height="73.5" rx="2" fill="url(#vc-blue)" id="vc-y-8" class="vc-y"><title>8:00 — 19 sessions</title></rect>
     <rect x="201.5" y="80" width="14.5" height="120" rx="2" fill="#161e2b"/>
     <rect x="201.5" y="80.0" width="14.5" height="120.0" rx="2" fill="url(#vc-blue)" id="vc-y-9" class="vc-y"><title>9:00 — 31 sessions</title></rect>
     <rect x="220.0" y="80" width="14.5" height="120" rx="2" fill="#161e2b"/>
@@ -76,7 +76,7 @@
     <rect x="386.5" y="80" width="14.5" height="120" rx="2" fill="#161e2b"/>
     <rect x="386.5" y="165.2" width="14.5" height="34.8" rx="2" fill="url(#vc-blue)" id="vc-y-19" class="vc-y"><title>19:00 — 9 sessions</title></rect>
     <rect x="405.0" y="80" width="14.5" height="120" rx="2" fill="#161e2b"/>
-    <rect x="405.0" y="130.3" width="14.5" height="69.7" rx="2" fill="url(#vc-blue)" id="vc-y-20" class="vc-y"><title>20:00 — 18 sessions</title></rect>
+    <rect x="405.0" y="134.2" width="14.5" height="65.8" rx="2" fill="url(#vc-blue)" id="vc-y-20" class="vc-y"><title>20:00 — 17 sessions</title></rect>
     <rect x="423.5" y="80" width="14.5" height="120" rx="2" fill="#161e2b"/>
     <rect x="423.5" y="111.0" width="14.5" height="89.0" rx="2" fill="url(#vc-blue)" id="vc-y-21" class="vc-y"><title>21:00 — 23 sessions</title></rect>
     <rect x="442.0" y="80" width="14.5" height="120" rx="2" fill="#161e2b"/>
