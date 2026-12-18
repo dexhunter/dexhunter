@@ -36,14 +36,14 @@
     <rect x="50.0" y="163.5" width="50.4" height="36.5" rx="3" fill="url(#vc-green)" id="vc-y-0" class="vc-y"><title>Mon: 28 sessions</title></rect>
     <text x="75.2" y="159.5" text-anchor="middle" fill="#9daec3" font-size="9">28</text>
     <rect x="112.4" y="80" width="50.4" height="120" rx="3" fill="#161e2b"/>
-    <rect x="112.4" y="159.6" width="50.4" height="40.4" rx="3" fill="url(#vc-green)" id="vc-y-1" class="vc-y"><title>Tue: 31 sessions</title></rect>
-    <text x="137.6" y="155.6" text-anchor="middle" fill="#9daec3" font-size="9">31</text>
+    <rect x="112.4" y="164.8" width="50.4" height="35.2" rx="3" fill="url(#vc-green)" id="vc-y-1" class="vc-y"><title>Tue: 27 sessions</title></rect>
+    <text x="137.6" y="160.8" text-anchor="middle" fill="#9daec3" font-size="9">27</text>
     <rect x="174.9" y="80" width="50.4" height="120" rx="3" fill="#161e2b"/>
     <rect x="174.9" y="155.7" width="50.4" height="44.3" rx="3" fill="url(#vc-green)" id="vc-y-2" class="vc-y"><title>Wed: 34 sessions</title></rect>
     <text x="200.1" y="151.7" text-anchor="middle" fill="#9daec3" font-size="9">34</text>
     <rect x="237.3" y="80" width="50.4" height="120" rx="3" fill="#161e2b"/>
-    <rect x="237.3" y="123.0" width="50.4" height="77.0" rx="3" fill="url(#vc-green)" id="vc-y-3" class="vc-y"><title>Thu: 59 sessions</title></rect>
-    <text x="262.5" y="119.0" text-anchor="middle" fill="#9daec3" font-size="9">59</text>
+    <rect x="237.3" y="120.4" width="50.4" height="79.6" rx="3" fill="url(#vc-green)" id="vc-y-3" class="vc-y"><title>Thu: 61 sessions</title></rect>
+    <text x="262.5" y="116.4" text-anchor="middle" fill="#9daec3" font-size="9">61</text>
     <rect x="299.7" y="80" width="50.4" height="120" rx="3" fill="#161e2b"/>
     <rect x="299.7" y="80.0" width="50.4" height="120.0" rx="3" fill="url(#vc-green)" id="vc-y-4" class="vc-y"><title>Fri: 92 sessions</title></rect>
     <text x="324.9" y="76.0" text-anchor="middle" fill="#9daec3" font-size="9">92</text>
