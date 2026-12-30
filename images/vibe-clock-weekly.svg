@@ -36,8 +36,8 @@
     <rect x="50.0" y="128.0" width="50.4" height="72.0" rx="3" fill="url(#vc-green)" id="vc-y-0" class="vc-y"><title>Mon: 27 sessions</title></rect>
     <text x="75.2" y="124.0" text-anchor="middle" fill="#9daec3" font-size="9">27</text>
     <rect x="112.4" y="80" width="50.4" height="120" rx="3" fill="#161e2b"/>
-    <rect x="112.4" y="130.7" width="50.4" height="69.3" rx="3" fill="url(#vc-green)" id="vc-y-1" class="vc-y"><title>Tue: 26 sessions</title></rect>
-    <text x="137.6" y="126.7" text-anchor="middle" fill="#9daec3" font-size="9">26</text>
+    <rect x="112.4" y="133.3" width="50.4" height="66.7" rx="3" fill="url(#vc-green)" id="vc-y-1" class="vc-y"><title>Tue: 25 sessions</title></rect>
+    <text x="137.6" y="129.3" text-anchor="middle" fill="#9daec3" font-size="9">25</text>
     <rect x="174.9" y="80" width="50.4" height="120" rx="3" fill="#161e2b"/>
     <rect x="174.9" y="141.3" width="50.4" height="58.7" rx="3" fill="url(#vc-green)" id="vc-y-2" class="vc-y"><title>Wed: 22 sessions</title></rect>
     <text x="200.1" y="137.3" text-anchor="middle" fill="#9daec3" font-size="9">22</text>
